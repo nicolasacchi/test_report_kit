@@ -5,7 +5,7 @@ require_relative "lib/test_report_kit/version"
 Gem::Specification.new do |spec|
   spec.name          = "test_report_kit"
   spec.version       = TestReportKit::VERSION
-  spec.authors       = ["1000farmacie"]
+  spec.authors       = ["Nicola Sacchi"]
   spec.summary       = "Unified RSpec coverage + profiling HTML dashboard"
   spec.description   = "Replaces Codecov with a free, self-hosted test reporting tool. " \
                         "Combines SimpleCov coverage, test-prof profiling, diff coverage, " \
